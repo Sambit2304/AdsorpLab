@@ -1,7 +1,31 @@
 {
-  "name": "absorplab",
-  "version": "0.1.0",
+  "name": "adsorplab",
+  "version": "1.0.0",
   "private": true,
+  "description": "Interactive Scientific Modeling Suite for Adsorption Isotherms, Kinetics, and Thermodynamics",
+  "author": "Sambit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sambit2304/AdsorpLab.git"
+  },
+  "keywords": [
+    "adsorption",
+    "isotherm",
+    "kinetics",
+    "thermodynamics",
+    "langmuir",
+    "freundlich",
+    "temkin",
+    "pseudo-first-order",
+    "pseudo-second-order",
+    "elovich",
+    "vant-hoff",
+    "nextjs",
+    "react",
+    "typescript",
+    "recharts"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,9 +33,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "lucide-react": "^1.28.0",
     "next": "16.3.0",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "recharts": "^3.10.1",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
